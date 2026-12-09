@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b34">
+  <meta name="description" content="L’AMRY rassemble les personnes attachées aux moulins et rivières des Yvelines. Découvrez l’association, son inventaire, ses visites et ses actions.">
+  <meta property="og:title" content="AMRY — Moulins & Rivières des Yvelines">
+  <meta property="og:description" content="Découvrir, préserver et faire vivre le patrimoine des moulins et des rivières des Yvelines.">
+  <meta property="og:type" content="website">
+  <title>AMRY — Moulins & Rivières des Yvelines</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "Association des Moulins et Rivières des Yvelines",
+    "alternateName": "AMRY",
+    "email": "lemoulindedannemarie@gmail.com",
+    "telephone": "+33609185444",
+    "foundingDate": "2026-03-05",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Le Moulin, 13 rue de la Mairie",
+      "postalCode": "78550",
+      "addressLocality": "Dannemarie",
+      "addressRegion": "Yvelines",
+      "addressCountry": "FR"
+    },
+    "memberOf": {
+      "@type": "Organization",
+      "name": "Fédération Française des Amis des Moulins"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --forest: #123b34;
+      --green: #1c6b5a;
+      --mint: #e8f1ee;
+      --cream: #f7f5ef;
+      --paper: #fffefa;
+      --sand: #eae4d7;
+      --water: #2f7d95;
+      --gold: #c8a24a;
+      --ink: #22302d;
+      --muted: #5d6b67;
+      --line: rgba(18, 59, 52, .13);
+      --shadow: 0 14px 40px rgba(18, 59, 52, .10);
+      --shadow-hover: 0 20px 50px rgba(18, 59, 52, .16);
+      --radius: 22px;
+      --max: 1160px;
+      --serif: "Fraunces", Georgia, serif;
+      --sans: "DM Sans", system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font: 16px/1.7 var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--green); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button, input, select, textarea { font: inherit; }
+    img, svg { max-width: 100%; }
+    h1, h2, h3, h4 {
+      margin: 0 0 .65em;
+      font-family: var(--serif);
+      font-weight: 600;
+      line-height: 1.16;
+      letter-spacing: -.025em;
+    }
+    h1 { font-size: clamp(2.6rem, 6vw, 5rem); }
+    h2 { font-size: clamp(2rem, 4vw, 3.1rem); }
+    h3 { font-size: clamp(1.25rem, 2.5vw, 1.55rem); }
+    p { margin: 0 0 1.1em; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+    .section { padding: clamp(4rem, 8vw, 7rem) 0; }
+    .section--white { background: var(--paper); }
+    .section--sand { background: var(--sand); }
+    .section-heading { max-width: 720px; margin-bottom: 2.4rem; }
+    .section-heading > p:last-child { color: var(--muted); font-size: 1.05rem; }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      margin-bottom: .9rem;
+      color: var(--green);
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      width: 30px;
+      height: 2px;
+      background: var(--gold);
+      content: "";
+    }
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+      padding: .75rem 1.25rem;
+      border: 1px solid var(--forest);
+      border-radius: 999px;
+      background: var(--forest);
+      color: white;
+      font-weight: 700;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+      cursor: pointer;
+    }
+    .button:hover {
+      transform: translateY(-2px);
+      background: var(--green);
+      color: white;
+      text-decoration: none;
+      box-shadow: var(--shadow);
+    }
+    .button--gold { background: var(--gold); border-color: var(--gold); color: #201a0c; }
+    .button--gold:hover { background: #d7b55f; border-color: #d7b55f; color: #201a0c; }
+    .button--outline { background: transparent; border-color: rgba(255,255,255,.55); color: white; }
+    .button--outline:hover { background: white; color: var(--forest); }
+
+    .skip-link {
+      position: absolute;
+      z-index: 200;
+      top: 10px;
+      left: 10px;
+      transform: translateY(-150%);
+      padding: .7rem 1rem;
+      border-radius: 8px;
+      background: white;
+      color: var(--forest);
+    }
+    .skip-link:focus { transform: none; }
+    :focus-visible { outline: 3px solid var(--water); outline-offset: 3px; }
+
+    .progress {
+      position: fixed;
+      z-index: 100;
+      inset: 0 auto auto 0;
+      width: 0;
+      height: 3px;
+      background: var(--gold);
+    }
+    .header {
+      position: sticky;
+      z-index: 60;
+      top: 0;
+      border-bottom: 1px solid var(--line);
+      background: rgba(247,245,239,.92);
+      backdrop-filter: blur(14px);
+    }
+    .header-inner {
+      position: relative;
+      display: flex;
+      min-height: 76px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .brand { display: flex; align-items: center; gap: .75rem; color: var(--ink); }
+    .brand:hover { text-decoration: none; }
+    .brand-mark {
+      display: grid;
+      width: 46px;
+      height: 46px;
+      place-items: center;
+      border-radius: 15px;
+      background: linear-gradient(145deg, var(--green), var(--forest));
+      color: white;
+      font: 700 1rem var(--serif);
+      box-shadow: var(--shadow);
+    }
+    .brand-name { display: block; font: 600 1rem/1.2 var(--serif); }
+    .brand-place { display: block; margin-top: .2rem; color: var(--muted); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; }
+    .nav { display: flex; align-items: center; gap: .2rem; }
+    .nav a { padding: .55rem .72rem; border-radius: 999px; color: var(--ink); font-size: .9rem; font-weight: 600; }
+    .nav a:hover { background: var(--mint); text-decoration: none; }
+    .nav .button { margin-left: .35rem; padding-inline: 1.1rem; color: white; }
+    .menu-button {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: white;
+      color: var(--forest);
+      cursor: pointer;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(5rem, 10vw, 8.5rem) 0 7rem;
+      background:
+        radial-gradient(800px 500px at 85% 15%, rgba(200,162,74,.22), transparent 62%),
+        radial-gradient(650px 500px at 5% 95%, rgba(47,125,149,.25), transparent 62%),
+        linear-gradient(140deg, #0d2c27, #123b34 58%, #1c594b);
+      color: white;
+    }
+    .hero::after {
+      position: absolute;
+      right: -5%;
+      bottom: -115px;
+      left: -5%;
+      height: 160px;
+      border-radius: 50% 50% 0 0;
+      background: var(--cream);
+      content: "";
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      align-items: center;
+      gap: clamp(2rem, 6vw, 5rem);
+    }
+    .hero .eyebrow { color: #e3c36f; }
+    .hero h1 { max-width: 760px; }
+    .hero h1 em { color: #e3c36f; font-style: normal; }
+    .hero-copy { max-width: 62ch; color: rgba(255,255,255,.86); font-size: 1.08rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.7rem; }
+    .hero-art {
+      padding: 1rem;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 28px;
+      background: rgba(255,255,255,.08);
+      box-shadow: 0 28px 80px rgba(0,0,0,.24);
+    }
+    .hero-art svg { display: block; width: 100%; }
+    .wheel { transform-origin: 150px 118px; animation: spin 9s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .stats {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      overflow: hidden;
+      margin-top: -1.6rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+    .stat { padding: 1.5rem 1rem; text-align: center; }
+    .stat + .stat { border-left: 1px solid var(--line); }
+    .stat strong { display: block; color: var(--forest); font: 600 clamp(2rem,4vw,3rem)/1 var(--serif); }
+    .stat span { display: block; margin-top: .55rem; color: var(--muted); font-size: .84rem; }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+    .card {
+      padding: 1.5rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+      box-shadow: 0 8px 26px rgba(18,59,52,.06);
+    }
+    .card-icon {
+      display: grid;
+      width: 46px;
+      height: 46px;
+      margin-bottom: 1rem;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--mint);
+      font-size: 1.3rem;
+    }
+    .card p:last-child { margin-bottom: 0; }
+    .quote {
+      margin: 1.7rem 0;
+      padding: .4rem 0 .4rem 1.1rem;
+      border-left: 3px solid var(--gold);
+      color: var(--muted);
+      font-family: var(--serif);
+      font-size: 1.2rem;
+    }
+    .quote cite { display: block; margin-top: .6rem; font: .82rem var(--sans); }
+
+    .pills { display: flex; flex-wrap: wrap; gap: .55rem; }
+    .pill { padding: .4rem .8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--mint); color: var(--forest); font-size: .82rem; }
+
+    .inventory-tools { display: flex; flex-wrap: wrap; gap: .8rem; margin-bottom: 1rem; }
+    .search {
+      display: flex;
+      flex: 1 1 280px;
+      align-items: center;
+      gap: .6rem;
+      padding: .65rem 1rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: white;
+    }
+    .search input { width: 100%; border: 0; outline: 0; background: transparent; color: var(--ink); }
+    .filters { display: flex; flex-wrap: wrap; gap: .4rem; }
+    .filter {
+      padding: .55rem .9rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: white;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .filter[aria-pressed="true"] { border-color: var(--forest); background: var(--forest); color: white; }
+    .count { color: var(--muted); font-size: .9rem; }
+    .mill-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; padding: 0; list-style: none; }
+    .mill {
+      display: flex;
+      gap: .8rem;
+      padding: 1rem;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--paper);
+    }
+    .mill-icon { display: grid; width: 36px; height: 36px; flex: 0 0 36px; place-items: center; border-radius: 11px; background: var(--sand); }
+    .mill strong { display: block; font: 600 1rem/1.3 var(--serif); }
+    .mill small { display: block; color: var(--muted); font-size: .8rem; }
+    .mill .mill-tag { margin-top: .25rem; color: var(--green); }
+    .empty { grid-column: 1/-1; padding: 2rem; border-radius: 16px; background: white; color: var(--muted); text-align: center; }
+
+    .notice {
+      padding: 1.2rem 1.4rem;
+      border: 1px solid rgba(47,125,149,.25);
+      border-radius: 16px;
+      background: #eef6f7;
+      color: #23434a;
+    }
+    .notice p:last-child { margin-bottom: 0; }
+    .timeline { display: grid; gap: 1rem; padding: 0; list-style: none; }
+    .timeline li { padding-left: 1.1rem; border-left: 2px solid var(--gold); }
+    .timeline strong { display: block; color: var(--forest); font-family: var(--serif); }
+    .event-list { display: grid; gap: .8rem; }
+    .event {
+      display: grid;
+      grid-template-columns: 90px 1fr auto;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.2rem;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--gold);
+      border-radius: 16px;
+      background: var(--paper);
+      box-shadow: 0 8px 24px rgba(18,59,52,.06);
+    }
+    .event-date { padding: .5rem; border-radius: 12px; background: var(--cream); text-align: center; }
+    .event-date strong { display: block; color: var(--forest); font: 600 1.7rem/1 var(--serif); }
+    .event-date span { color: var(--muted); font-size: .7rem; text-transform: uppercase; }
+    .event h3 { margin-bottom: .25rem; font-size: 1.1rem; }
+    .event p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .event-location { display: block; margin-top: .25rem; color: var(--green); font-size: .82rem; }
+    .event-status { padding: .3rem .65rem; border-radius: 999px; background: var(--mint); color: var(--forest); font-size: .72rem; white-space: nowrap; }
+    .event.is-past { opacity: .68; border-left-color: var(--line); }
+    .event.is-past .event-status { background: var(--sand); color: var(--muted); }
+
+    .membership { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; align-items: start; }
+    .price { color: var(--forest); font: 600 3rem/1 var(--serif); }
+    .iban { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem; margin: 1rem 0; padding: .9rem; border: 1px dashed rgba(18,59,52,.3); border-radius: 14px; background: var(--cream); }
+    .iban code { font-size: .92rem; overflow-wrap: anywhere; }
+    .copy-button { padding: .45rem .8rem; border: 1px solid var(--green); border-radius: 999px; background: white; color: var(--forest); cursor: pointer; }
+    .benefits { display: grid; gap: .65rem; padding: 0; list-style: none; }
+    .benefits li::before { margin-right: .55rem; color: var(--green); content: "✓"; font-weight: 700; }
+
+    .contact-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 2rem; }
+    .contact-list { padding: 0; list-style: none; }
+    .contact-list li { margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+    .contact-list strong { display: block; color: var(--muted); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; }
+    form { padding: 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: white; box-shadow: var(--shadow); }
+    .field { margin-bottom: 1rem; }
+    .field label { display: block; margin-bottom: .35rem; font-size: .88rem; font-weight: 700; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: .75rem .85rem;
+      border: 1px solid rgba(18,59,52,.22);
+      border-radius: 11px;
+      background: var(--cream);
+      color: var(--ink);
+    }
+    .field textarea { min-height: 130px; resize: vertical; }
+    .field-error { display: none; margin: .25rem 0 0; color: #a33; font-size: .8rem; }
+    .field.invalid .field-error { display: block; }
+    .field.invalid input, .field.invalid textarea { border-color: #b44; }
+    .form-note, .form-status { margin-top: 1rem; color: var(--muted); font-size: .82rem; }
+    .form-status { padding: .8rem; border-radius: 10px; background: var(--mint); color: var(--forest); }
+    .footer { padding: 3.5rem 0 1.5rem; background: #0d2c27; color: rgba(255,255,255,.78); }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+    .footer h2 { color: white; font: 600 1.15rem var(--serif); }
+    .footer a { color: white; }
+    .footer ul { padding: 0; list-style: none; }
+    .footer li { margin-bottom: .4rem; }
+    .footer-bottom { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.16); color: rgba(255,255,255,.62); font-size: .82rem; }
+    .back-top {
+      position: fixed;
+      z-index: 50;
+      right: 1rem;
+      bottom: 1rem;
+      width: 46px;
+      height: 46px;
+      border: 0;
+      border-radius: 50%;
+      background: var(--forest);
+      color: white;
+      font-size: 1.2rem;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+    }
+
+    @media (max-width: 900px) {
+      .menu-button { display: block; }
+      .nav {
+        position: absolute;
+        top: calc(100% + 1px);
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        padding: .8rem;
+        border: 1px solid var(--line);
+        border-radius: 0 0 16px 16px;
+        background: var(--paper);
+        box-shadow: var(--shadow);
+      }
+      .nav.open { display: flex; flex-direction: column; }
+      .nav a { padding: .75rem; }
+      .nav .button { margin: .3rem 0 0; }
+      .hero-grid, .two-col, .membership, .contact-grid { grid-template-columns: 1fr; }
+      .hero-art { max-width: 560px; }
+      .mill-list { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .wrap { width: min(var(--max), calc(100% - 28px)); }
+      .hero { padding-top: 4rem; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .stat:nth-child(3) { border-left: 0; border-top: 1px solid var(--line); }
+      .stat:nth-child(4) { border-top: 1px solid var(--line); }
+      .cards, .mill-list { grid-template-columns: 1fr; }
+      .event { grid-template-columns: 66px 1fr; }
+      .event-status { grid-column: 2; justify-self: start; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .brand-name { font-size: .9rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#accueil" aria-label="AMRY, accueil">
+        <span class="brand-mark">AMRY</span>
+        <span>
+          <span class="brand-name">Moulins &amp; Rivières des Yvelines</span>
+          <span class="brand-place">Dannemarie · Yvelines</span>
+        </span>
+      </a>
+
+      <button class="menu-button" id="menuButton" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation">☰</button>
+      <nav class="nav" id="navigation" aria-label="Navigation principale">
+        <a href="#association">L’association</a>
+        <a href="#inventaire">Inventaire</a>
+        <a href="#droit-eau">Droit d’eau</a>
+        <a href="#agenda">Agenda</a>
+        <a class="button" href="#contact">Nous contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Une association ancrée dans les Yvelines</p>
+          <h1>Faire vivre nos <em>moulins</em>, préserver nos <em>rivières</em>.</h1>
+          <p class="hero-copy">
+            L’Association des Moulins et Rivières des Yvelines rassemble les personnes attachées
+            au patrimoine meunier. Elle encourage les échanges, les visites et la connaissance
+            des moulins et de leurs rivières.
+          </p>
+          <div class="hero-actions">
+            <a class="button button--gold" href="#adhesion">Découvrir l’adhésion</a>
+            <a class="button button--outline" href="#inventaire">Explorer l’inventaire</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 300 200">
+            <defs>
+              <linearGradient id="sky" x2="0" y2="1">
+                <stop offset="0" stop-color="#2b6d63"/>
+                <stop offset="1" stop-color="#164a41"/>
+              </linearGradient>
+              <linearGradient id="river" x2="0" y2="1">
+                <stop offset="0" stop-color="#4fa3ba"/>
+                <stop offset="1" stop-color="#1d5c73"/>
+              </linearGradient>
+            </defs>
+            <rect width="300" height="200" rx="18" fill="url(#sky)"/>
+            <path d="M35 125h78V82L74 57 35 82z" fill="#e9dfc9"/>
+            <path d="M74 57l39 25H35z" fill="#b0573a"/>
+            <rect x="64" y="98" width="18" height="27" fill="#5d6b67"/>
+            <rect x="108" y="112" width="160" height="15" rx="4" fill="url(#river)"/>
+            <g class="wheel" stroke="#f0e4c8">
+              <circle cx="153" cy="119" r="34" fill="none" stroke-width="4"/>
+              <circle cx="153" cy="119" r="5" fill="#f0e4c8"/>
+              <g stroke-width="3">
+                <path d="M153 85v68M119 119h68M129 95l48 48M177 95l-48 48"/>
+              </g>
+            </g>
+            <path d="M0 171q20-8 40 0t40 0t40 0t40 0t40 0t40 0t40 0v29H0z" fill="#2f7d95" opacity=".8"/>
+            <path d="M0 183q20-8 40 0t40 0t40 0t40 0t40 0t40 0t40 0v17H0z" fill="#123b34"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap stats" aria-label="Quelques chiffres clés">
+      <div class="stat"><strong>276</strong><span>moulins recensés en 1940</span></div>
+      <div class="stat"><strong>270</strong><span>moulins identifiés dans les Yvelines</span></div>
+      <div class="stat"><strong>85</strong><span>moulins déjà documentés</span></div>
+      <div class="stat"><strong>1000+</strong><span>ans d’histoire meunière</span></div>
+    </div>
+
+    <section class="section" id="association">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Qui sommes-nous ?</p>
+          <h2>Relier les propriétaires, partager les connaissances</h2>
+          <p>
+            Créée le 5 mars 2026, l’AMRY a pour objet de faire connaître les moulins à eau et à vent
+            des Yvelines, de favoriser les échanges entre personnes concernées et de mettre en valeur
+            ce patrimoine.
+          </p>
+        </div>
+        <div class="two-col">
+          <div>
+            <h3>Une association de terrain</h3>
+            <p>
+              Rencontres, visites, recherches et partage d’expériences : l’association souhaite
+              contribuer à une meilleure connaissance des moulins, de leurs ouvrages hydrauliques
+              et de leur histoire locale.
+            </p>
+            <blockquote class="quote">
+              « Valorisons nos moulins. Arrêtons de les détruire, utilisons leur potentiel. »
+              <cite>Meyneng P., <em>Moulins de France</em>, n° 126, avril 2021</cite>
+            </blockquote>
+            <div class="pills" aria-label="Nos engagements">
+              <span class="pill">Patrimoine</span>
+              <span class="pill">Rencontres</span>
+              <span class="pill">Transmission</span>
+              <span class="pill">Rivières</span>
+            </div>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">📜</div>
+              <h3>Un patrimoine à transmettre</h3>
+              <p>Les moulins, leurs biefs et leurs ouvrages racontent l’histoire des vallées et des activités humaines.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">🤝</div>
+              <h3>Des échanges utiles</h3>
+              <p>L’association facilite les rencontres et le partage d’expériences entre propriétaires et passionnés.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">🌿</div>
+              <h3>Des rivières vivantes</h3>
+              <p>La connaissance des moulins et des cours d’eau aide à mieux comprendre les enjeux locaux.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">🧭</div>
+              <h3>Des visites sur le terrain</h3>
+              <p>Les visites permettent de découvrir les lieux et d’échanger directement avec leurs propriétaires.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" id="inventaire">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Inventaire</p>
+          <h2>Les moulins que nous suivons</h2>
+          <p>
+            Cette sélection présente les moulins actuellement publiés dans notre inventaire.
+            Recherchez par nom ou par commune, ou filtrez par catégorie. La liste s’enrichit
+            au fil des recherches et des rencontres.
+          </p>
+        </div>
+
+        <div class="inventory-tools">
+          <label class="search">
+            <span aria-hidden="true">⌕</span>
+            <input id="search" type="search" placeholder="Nom du moulin ou commune…" aria-label="Rechercher un moulin par nom ou commune">
+          </label>
+          <div class="filters" id="filters" role="group" aria-label="Filtrer les moulins">
+            <button class="filter" type="button" data-category="tous" aria-pressed="true">Tous</button>
+            <button class="filter" type="button" data-category="eau" aria-pressed="false">À eau</button>
+            <button class="filter" type="button" data-category="visite" aria-pressed="false">Visités</button>
+            <button class="filter" type="button" data-category="contact" aria-pressed="false">En contact</button>
+          </div>
+        </div>
+        <p class="count" id="count" aria-live="polite"></p>
+        <ul class="mill-list" id="millList"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="droit-eau">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Droit d’eau</p>
+          <h2>Des situations à examiner au cas par cas</h2>
+          <p>
+            Les droits et obligations liés à un moulin dépendent notamment de son histoire,
+            de ses ouvrages et de sa situation administrative. Les informations ci-dessous
+            ne remplacent pas un conseil juridique personnalisé.
+          </p>
+        </div>
+        <div class="two-col">
+          <div>
+            <h3>Quelques points à documenter</h3>
+            <ul class="timeline">
+              <li><strong>Les archives et titres</strong>Rechercher les documents anciens, actes, plans et autorisations utiles à la compréhension du moulin.</li>
+              <li><strong>Les ouvrages existants</strong>Décrire les seuils, vannes, canaux et autres éléments présents sur le site.</li>
+              <li><strong>La situation actuelle</strong>Les démarches applicables peuvent varier selon les lieux, les usages et les caractéristiques du cours d’eau.</li>
+            </ul>
+          </div>
+          <aside class="notice">
+            <h3>Un sujet technique et juridique</h3>
+            <p>
+              Une règle générale ne permet pas de conclure automatiquement sur les droits d’un moulin.
+              Avant toute démarche ou modification d’ouvrage, rapprochez-vous des services compétents
+              et, si nécessaire, d’un professionnel du droit de l’eau.
+            </p>
+            <p><a href="#contact">Contacter l’association pour échanger →</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="visites">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Découvertes</p>
+          <h2>Des moulins, des histoires, des rencontres</h2>
+          <p>Quelques lieux évoqués par l’association et ses membres. Les informations historiques et pratiques sont à confirmer auprès des propriétaires.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🏰</div>
+            <h3>Moulin de Mormoulins</h3>
+            <p>À Chaudon, en Eure-et-Loir, ce moulin conserve des ouvrages hydrauliques et des éléments patrimoniaux remarquables.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🌊</div>
+            <h3>Moulin de Fauvau</h3>
+            <p>Situé à Milon-la-Chapelle, le moulin est lié à l’histoire de Port-Royal et de la vallée.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🌳</div>
+            <h3>Moulin des Clayes</h3>
+            <p>Un lieu lié à l’histoire de Saint-Rémy-lès-Chevreuse et aux évolutions de l’Yvette.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🐎</div>
+            <h3>Moulin de Vauptain</h3>
+            <p>À Buc, ce site historique se trouve dans la vallée de la Bièvre, au sein d’un domaine aujourd’hui associé à un haras.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="agenda">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Agenda</p>
+          <h2>Rendez-vous de l’association</h2>
+          <p>Les dates et modalités sont susceptibles d’évoluer. Contactez l’association pour confirmer les informations avant de vous déplacer.</p>
+        </div>
+        <div class="event-list" id="eventList"></div>
+      </div>
+    </section>
+
+    <section class="section section--white" id="adhesion">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Nous rejoindre</p>
+          <h2>Adhérer à l’AMRY</h2>
+          <p>Propriétaire d’un moulin ou simplement attaché à ce patrimoine, votre adhésion soutient les échanges et les actions de l’association.</p>
+        </div>
+        <div class="membership">
+          <article class="card">
+            <h3>Cotisation annuelle</h3>
+            <p class="price">30 €</p>
+            <p>Par adhérent. Paiement possible par virement, chèque ou espèces.</p>
+            <h4>Virement bancaire</h4>
+            <div class="iban">
+              <code id="iban">FR76 3006 6108 2500 0204 5410 162</code>
+              <button class="copy-button" id="copyIban" type="button">Copier l’IBAN</button>
+            </div>
+            <p>
+              CIC, 67 Grande Rue, 78550 Houdan<br>
+              <strong>Intitulé :</strong> Association des Moulins et des Rivières des Yvelines
+            </p>
+            <p class="form-note">Pensez à vérifier les coordonnées bancaires auprès de l’association avant tout virement.</p>
+          </article>
+          <div>
+            <h3>Pourquoi adhérer ?</h3>
+            <ul class="benefits">
+              <li>Participer aux échanges entre membres</li>
+              <li>Prendre part aux visites et aux assemblées générales</li>
+              <li>Contribuer à l’inventaire des moulins</li>
+              <li>Soutenir la mise en valeur du patrimoine meunier</li>
+            </ul>
+            <h3 style="margin-top:2rem">Le bureau</h3>
+            <p>Présidente : Sylvie Bouigue · Secrétaire : Hugues Natali · Trésorier : Philippe Coffre.</p>
+            <a class="button" href="#contact">Demander le bulletin d’adhésion</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Parlons de votre moulin</h2>
+          <p>Une question, un moulin à signaler ou une visite à proposer ? Écrivez-nous.</p>
+        </div>
+        <div class="contact-grid">
+          <ul class="contact-list">
+            <li><strong>Siège social</strong>Le Moulin, 13 rue de la Mairie<br>78550 Dannemarie</li>
+            <li><strong>Courriel</strong><a href="mailto:lemoulindedannemarie@gmail.com">lemoulindedannemarie@gmail.com</a></li>
+            <li><strong>Téléphone</strong><a href="tel:+33609185444">06 09 18 54 44</a></li>
+            <li><strong>Fédération</strong>Membre de la Fédération Française des Amis des Moulins</li>
+          </ul>
+
+          <div>
+            <form id="contactForm" novalidate>
+              <div class="field">
+                <label for="name">Nom et prénom *</label>
+                <input id="name" name="name" autocomplete="name" required>
+                <p class="field-error">Merci d’indiquer votre nom.</p>
+              </div>
+              <div class="field">
+                <label for="email">Adresse électronique *</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+                <p class="field-error">Merci de vérifier votre adresse électronique.</p>
+              </div>
+              <div class="field">
+                <label for="subject">Sujet</label>
+                <select id="subject" name="subject">
+                  <option>Adhésion à l’association</option>
+                  <option>Question sur un moulin</option>
+                  <option>Signaler un moulin</option>
+                  <option>Participer à une visite</option>
+                  <option>Autre demande</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="message">Votre message *</label>
+                <textarea id="message" name="message" required placeholder="Commune, nom du moulin, question…"></textarea>
+                <p class="field-error">Merci d’écrire un message d’au moins quelques mots.</p>
+              </div>
+              <button class="button" type="submit">Préparer mon courriel</button>
+              <p class="form-note">
+                Le formulaire ouvre votre logiciel de messagerie. Le message n’est pas envoyé automatiquement.
+              </p>
+              <p class="form-status" id="formStatus" role="status" hidden></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h2>Association des Moulins et Rivières des Yvelines</h2>
+          <p>Faire connaître les moulins, favoriser les échanges et transmettre un patrimoine vivant.</p>
+        </div>
+        <div>
+          <h2>Explorer</h2>
+          <ul>
+            <li><a href="#association">L’association</a></li>
+            <li><a href="#inventaire">Inventaire</a></li>
+            <li><a href="#droit-eau">Droit d’eau</a></li>
+            <li><a href="#agenda">Agenda</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Nous joindre</h2>
+          <ul>
+            <li><a href="mailto:lemoulindedannemarie@gmail.com">Nous écrire</a></li>
+            <li><a href="tel:+33609185444">06 09 18 54 44</a></li>
+            <li>Dannemarie · Yvelines</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="year"></span> Association des Moulins et Rivières des Yvelines — A.M.R.Y.
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="Revenir en haut de page" hidden>↑</button>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const mills = [
+        ["Moulin de Vaugien","Saint-Rémy-lès-Chevreuse",["eau","contact"]],
+        ["Moulin de Carrières","Carrières-sur-Seine",["eau","contact"]],
+        ["Moulin du haras de Vauptain","Buc",["eau","visite","contact"]],
+        ["Le Moulin, 1826","Houdan",["eau","contact"]],
+        ["Moulin d'Héricourt","Yvelines",["eau","contact"]],
+        ["Moulin de la Forge","Yvelines",["eau","contact"]],
+        ["Moulin de Vilgris","Clairefontaine-en-Yvelines",["eau","contact"]],
+        ["Moulin de Lavagot","Lévis-Saint-Nom",["eau","contact"]],
+        ["Moulin d'Orzeau","Tessancourt-sur-Aubette",["eau","contact"]],
+        ["Moulin de la Geneste","Yvelines",["eau","contact"]],
+        ["Moulin du Haubert","Brueil-en-Vexin",["eau","contact"]],
+        ["Moulin du château de Mauvières","Saint-Forget",["eau"]],
+        ["Moulin d'Orgeval","Orgeval",["eau"]],
+        ["Moulin de la Reillère","Mantes-la-Ville",["eau"]],
+        ["Moulin de la Rivière","Épône",["eau"]],
+        ["Moulin d'Andret","Prunay-en-Yvelines",["eau"]],
+        ["Moulin Neuf","Lévis-Saint-Nom",["eau"]],
+        ["Moulin de Coubertin","Saint-Rémy-lès-Chevreuse",["eau"]],
+        ["Moulin Neuf","Saint-Arnoult-en-Yvelines",["eau"]],
+        ["Moulin de Saint-Fargeot","Longvilliers",["eau"]],
+        ["Moulin des Échellettes","Yvelines",["eau"]],
+        ["Moulin des Épaillard","Mantes-la-Ville",["eau"]],
+        ["Moulin de Villébrun","Saint-Mesme",["eau"]],
+        ["Moulin de Boutareine","Sonchamp",["eau"]],
+        ["Moulin Moyen","Sonchamp",["eau"]],
+        ["Moulin de Bechereau","La Celle-les-Bordes",["eau"]],
+        ["Moulin de la Trévoye","Saint-Arnoult-en-Yvelines",["eau"]],
+        ["Moulin de Chambarnoux","Bullion",["eau"]],
+        ["Moulin de Brétigny","Bonnelles",["eau"]],
+        ["Moulin des Roches","Saint-Forget",["eau"]],
+        ["Moulin de la Manufacture","Jouy-en-Josas",["eau"]],
+        ["Moulin du château de Vilvert","Jouy-en-Josas",["eau"]],
+        ["Moulin à Tan","Meulan-en-Yvelines",["eau"]],
+        ["Moulin de la Machine","Milon-la-Chapelle",["eau"]],
+        ["Moulin du Rhodon","Saint-Rémy-lès-Chevreuse",["eau"]],
+        ["Moulin du château de la Villette","Condécourt",["eau"]],
+        ["Moulin de Metz","Gaillon-sur-Montcient",["eau"]],
+        ["Moulin des Marais","Hardricourt",["eau"]],
+        ["Ferme du Petit Moulin","Brueil-en-Vexin",["eau"]],
+        ["Moulin des Roches","Jambville",["eau"]],
+        ["Moulin de Feauveau (Fauvau)","Milon-la-Chapelle",["eau","visite"]],
+        ["Moulin des Clayes","Saint-Rémy-lès-Chevreuse",["eau","visite"]],
+        ["Moulin de Mormoulins","Chaudon (28)",["eau","visite"]],
+        ["Moulin de Giboudet","Yvelines",["eau","contact"]],
+        ["Moulin des Arts","Houdan",["contact"]]
+      ].map(([name, town, categories]) => ({ name, town, categories }));
+
+      const events = [
+        {
+          date:"2026-06-28",
+          title:"Journée des Moulins : visite du moulin de Mormoulins",
+          location:"Mormoulins, Chaudon (Eure-et-Loir)",
+          description:"Visite guidée par le propriétaire, en compagnie de Patrimoine et Nature de Richebourg. Participation annoncée : 10 € par personne."
+        },
+        {
+          date:"2026-08-25",
+          title:"Tour de moulins : le moulin des Clayes",
+          location:"Saint-Rémy-lès-Chevreuse",
+          description:"Rencontre autour du moulin, de ses éléments hydrauliques et de l’évolution de sa situation."
+        },
+        {
+          date:"2026-09-30",
+          title:"Courrier au maire de Milon-la-Chapelle",
+          location:"Milon-la-Chapelle",
+          description:"Contribution de l’association concernant le bief du moulin de Fauvau."
+        },
+        {
+          date:"2027-01-10",
+          title:"Assemblée générale annuelle de l’association",
+          location:"Moulin de Dannemarie, 13 rue de la Mairie, 78550 Dannemarie",
+          description:"Date indicative à confirmer par courriel."
+        },
+        {
+          date:"2027-06-27",
+          title:"Journée des Moulins en France",
+          location:"Lieu à définir dans les Yvelines",
+          description:"Le moulin retenu et les modalités pratiques seront annoncés aux adhérents."
+        }
+      ];
+
+      const labels = { eau:"Moulin à eau", visite:"Déjà visité", contact:"Propriétaire en contact" };
+      const icons = { eau:"💧", visite:"🧭", contact:"🤝" };
+      const months = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+      const normalize = value => value.toLocaleLowerCase("fr").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+      // Menu mobile
+      const menuButton = document.getElementById("menuButton");
+      const navigation = document.getElementById("navigation");
+      menuButton.addEventListener("click", () => {
+        const open = navigation.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", String(open));
+        menuButton.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+      });
+      navigation.addEventListener("click", event => {
+        if (event.target.closest("a")) {
+          navigation.classList.remove("open");
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Ouvrir le menu");
+        }
+      });
+
+      // Barre de progression et bouton retour en haut
+      const progress = document.getElementById("progress");
+      const backTop = document.getElementById("backTop");
+      const updateScroll = () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        progress.style.width = `${max > 0 ? (window.scrollY / max) * 100 : 0}%`;
+        backTop.hidden = window.scrollY < 600;
+      };
+      window.addEventListener("scroll", updateScroll, { passive:true });
+      updateScroll();
+      backTop.addEventListener("click", () => window.scrollTo({ top:0, behavior:"smooth" }));
+
+      // Inventaire : recherche et filtres
+      const list = document.getElementById("millList");
+      const search = document.getElementById("search");
+      const count = document.getElementById("count");
+      let activeCategory = "tous";
+
+      function renderMills() {
+        const query = normalize(search.value.trim());
+        const results = mills.filter(mill => {
+          const matchesText = !query || normalize(`${mill.name} ${mill.town}`).includes(query);
+          const matchesCategory = activeCategory === "tous" || mill.categories.includes(activeCategory);
+          return matchesText && matchesCategory;
+        });
+
+        list.replaceChildren();
+        if (!results.length) {
+          const empty = document.createElement("li");
+          empty.className = "empty";
+          empty.textContent = "Aucun moulin ne correspond à cette recherche. Essayez un autre terme ou contactez-nous pour signaler un moulin.";
+          list.appendChild(empty);
+        } else {
+          results.forEach(mill => {
+            const item = document.createElement("li");
+            item.className = "mill";
+            const icon = document.createElement("span");
+            icon.className = "mill-icon";
+            icon.setAttribute("aria-hidden", "true");
+            icon.textContent = icons[mill.categories[0]] || "🏠";
+
+            const details = document.createElement("div");
+            const name = document.createElement("strong");
+            name.textContent = mill.name;
+            const town = document.createElement("small");
+            town.textContent = mill.town;
+            details.append(name, town);
+
+            const category = [...mill.categories].reverse().find(value => labels[value]);
+            if (category) {
+              const tag = document.createElement("small");
+              tag.className = "mill-tag";
+              tag.textContent = labels[category];
+              details.appendChild(tag);
+            }
+            item.append(icon, details);
+            list.appendChild(item);
+          });
+        }
+
+        count.textContent = `${results.length} moulin${results.length > 1 ? "s" : ""} affiché${results.length > 1 ? "s" : ""} sur ${mills.length}.`;
+      }
+
+      search.addEventListener("input", renderMills);
+      document.getElementById("filters").addEventListener("click", event => {
+        const button = event.target.closest("[data-category]");
+        if (!button) return;
+        activeCategory = button.dataset.category;
+        document.querySelectorAll(".filter").forEach(filter => {
+          filter.setAttribute("aria-pressed", String(filter === button));
+        });
+        renderMills();
+      });
+      renderMills();
+
+      // Agenda : statut automatiquement calculé par rapport à la date du visiteur
+      const eventList = document.getElementById("eventList");
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+
+      events.sort((a, b) => new Date(a.date) - new Date(b.date)).forEach(event => {
+        const date = new Date(`${event.date}T12:00:00`);
+        const past = date < today;
+        const article = document.createElement("article");
+        article.className = `event${past ? " is-past" : ""}`;
+
+        const dateBox = document.createElement("div");
+        dateBox.className = "event-date";
+        const day = document.createElement("strong");
+        day.textContent = date.getDate();
+        const month = document.createElement("span");
+        month.textContent = `${months[date.getMonth()]} ${date.getFullYear()}`;
+        dateBox.append(day, month);
+
+        const details = document.createElement("div");
+        const title = document.createElement("h3");
+        title.textContent = event.title;
+        const description = document.createElement("p");
+        description.textContent = event.description;
+        const location = document.createElement("span");
+        location.className = "event-location";
+        location.textContent = `📍 ${event.location}`;
+        details.append(title, description, location);
+
+        const status = document.createElement("span");
+        status.className = "event-status";
+        status.textContent = past ? "Terminé" : "À venir";
+        article.append(dateBox, details, status);
+        eventList.appendChild(article);
+      });
+
+      // Copier l'IBAN
+      document.getElementById("copyIban").addEventListener("click", async event => {
+        const button = event.currentTarget;
+        const iban = document.getElementById("iban").textContent.replace(/\s/g, "");
+        try {
+          await navigator.clipboard.writeText(iban);
+          button.textContent = "IBAN copié ✓";
+        } catch {
+          window.prompt("Copiez l’IBAN :", iban);
+          button.textContent = "Copiez l’IBAN ci-dessus";
+        }
+        window.setTimeout(() => { button.textContent = "Copier l’IBAN"; }, 2500);
+      });
+
+      // Formulaire : prépare un courriel, sans envoyer les données à un serveur
+      const form = document.getElementById("contactForm");
+      const status = document.getElementById("formStatus");
+
+      form.addEventListener("submit", event => {
+        event.preventDefault();
+        const name = document.getElementById("name");
+        const email = document.getElementById("email");
+        const message = document.getElementById("message");
+        const fields = [
+          [name, Boolean(name.value.trim())],
+          [email, /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())],
+          [message, message.value.trim().length >= 10]
+        ];
+
+        let valid = true;
+        fields.forEach(([field, ok]) => {
+          field.closest(".field").classList.toggle("invalid", !ok);
+          if (!ok) valid = false;
+        });
+        if (!valid) {
+          status.hidden = true;
+          fields.find(([, ok]) => !ok)[0].focus();
+          return;
+        }
+
+        const subject = document.getElementById("subject").value;
+        const body = `Nom : ${name.value.trim()}\nCourriel : ${email.value.trim()}\nSujet : ${subject}\n\n${message.value.trim()}`;
+        status.textContent = "Votre logiciel de messagerie va s’ouvrir avec le message préparé. Il faudra encore valider l’envoi.";
+        status.hidden = false;
+        window.location.href = `mailto:lemoulindedannemarie@gmail.com?subject=${encodeURIComponent("[AMRY] " + subject)}&body=${encodeURIComponent(body)}`;
+      });
+
+      form.addEventListener("input", event => {
+        const field = event.target.closest(".field");
+        if (field) field.classList.remove("invalid");
+      });
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
